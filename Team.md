@@ -1,0 +1,15 @@
+# Team players
+
+| # | Name	| Age  	| Interests  	| Skills  	| Hours availability  	| Skype, Email & Facebook |
+|--- |---	|---	|---	|---	|---	|--- |
+|1| Roman Rodomansky | 27	| Self-Education, Business, Sport, Music | FrontEnd & BackEnd | 0.5h/day | roman.rodomanskyy roman@cursor.education https://fb.com/roman.rodomansky |
+|2| Andrii Sheremeta | 25 | Gym, Sport fishing, Waiter | HTML Markup, JavaScript, Marketing | 3h/day | {skype, email & facebook} |
+|3| Nazar Streletskyi | 22 | Bicycle, Car driving, d3.js | SQL (Mongo), D3.js, Node.js | {hours available per day} | {skype, email & facebook} |
+|4| Leonid Krainov | 31 | Modeling, Board Games, Books | HTML Markup, JavaScript | {hours available per day} | {skype, email & facebook} |
+|5| Roman Markhevka | {age} | {interests} | {what you can do} | {hours available per day} | {skype, email & facebook} |
+|6| Jared Hlukhovetsky | 25 | Mountains, Car driving, WoW | {what you can do} | 3h/day | {skype, email & facebook} |
+|7| Vasyl Khoroshcho | 24 | Repairing, Unity3d | {what you can do} | 2-3h/d | {skype, email & facebook} |
+|8| Dmytro Tsmots | 26 | Repairing, Mountains, Ping-Pong | Database, Backend | 3-6h/day | {skype, email & facebook} |
+|9| Ihor Pylypyak | 26 | Soccer, Animals, Traveling | Frontend, HTML Markup | 3h/day | {skype, email & facebook} |
+|10| Volodymyr Medvid | 20 | Chess, Psychology | Frontend, UX | 5-8h/day | {skype, email & facebook} |
+|{n}| {name} | {age} | {interests} | {what you can do} | {hours available per day} | {skype, email & facebook} |
