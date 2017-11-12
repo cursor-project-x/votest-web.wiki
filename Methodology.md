@@ -27,6 +27,7 @@
   4. TeamLead notes all issues/impediments, and afterwards helps to resolve them
   5. This meeting is not for monitoring the team
   6. Via text if you can't be present
+     - if you do not feel well today, and going to take day-off - please inform your team
 
 - Sprint Review (Demo) _(every Friday)_
 
