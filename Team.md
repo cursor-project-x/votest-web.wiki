@@ -1,6 +1,6 @@
 # Team players
 
-| # | Name	| Age  	| Interests  	| Skills  	| Hours availability  	| Skype, Email & Facebook |
+| # | Name	| Age  	| Interests  	| Skills  	| Hours availability  	| Github, Skype, Email & Facebook |
 |--- |---	|---	|---	|---	|---	|--- |
 |1| Roman Rodomansky | 27	| Self-Education, Business, Sport, Music | FrontEnd & BackEnd | 0.5h/day | roman.rodomanskyy roman@cursor.education https://fb.com/roman.rodomansky |
 |2| Andrii Sheremeta | 25 | Gym, Sport fishing, Waiter | HTML Markup, JavaScript, Marketing | 3h/day | {skype, email & facebook} |
