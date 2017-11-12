@@ -11,5 +11,5 @@
 |7| Vasyl Khoroshcho | 24 | Repairing, Unity3d | {what you can do} | 2-3h/d | {skype, email & facebook} |
 |8| Dmytro Tsmots | 26 | Repairing, Mountains, Ping-Pong | Database, Backend | 3-6h/day | {skype, email & facebook} |
 |9| Ihor Pylypyak | 26 | Soccer, Animals, Traveling | Frontend, HTML Markup | 3h/day | {skype, email & facebook} |
-|10| Volodymyr Medvid | 20 | Chess, Psychology | Frontend, UX | 5-8h/day | {skype, email & facebook} |
+|10| Volodymyr Medvid | 20 | Chess, Psychology | BackEnd, Frontend, UX | 5-8h/day | volodymyrmedvid medvid.volodya@gmail.com https://www.facebook.com/volodimir.medvid |
 |{n}| {name} | {age} | {interests} | {what you can do} | {hours available per day} | {skype, email & facebook} |
