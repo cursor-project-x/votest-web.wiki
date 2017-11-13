@@ -3,7 +3,7 @@
 | # | Name	| Age  	| Interests  	| Skills  	| Hours availability  	| Github, Skype, Email & Facebook |
 |--- |---	|---	|---	|---	|---	|--- |
 |1| Roman Rodomansky | 27	| Self-Education, Business, Sport, Music | FrontEnd & BackEnd | 0.5h/day | roman.rodomanskyy roman@cursor.education https://fb.com/roman.rodomansky |
-|2| Andrii Sheremeta | 25 | Gym, Sport fishing, Waiter | HTML Markup, JavaScript, Marketing | 3h/day | {skype, email & facebook} |
+|2| Andrii Sheremeta | 25 | Gym, Sport fishing, Waiter | HTML Markup, JavaScript, Marketing | 3h/day | {greenlion4uk, andriykko@gmail.com https://www.facebook.com/slonotopenkos} |
 |3| Nazar Streletskyi | 22 | Bicycle, Car driving, d3.js | SQL (Mongo), D3.js, Node.js | {hours available per day} | {skype, email & facebook} |
 |4| Leonid Krainov | 31 | Modeling, Board Games, Books | HTML Markup, JavaScript | {hours available per day} | {skype, email & facebook} |
 |5| Roman Markhevka | 30 | Sport, DIY,Traveling | HTML Markup, JavaScript | 4-8h/day | romkoblyskavka markhevkaroman@gmail.com https://www.facebook.com/markhevka|
