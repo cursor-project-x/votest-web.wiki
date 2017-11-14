@@ -9,7 +9,7 @@
 |5| Roman Markhevka | 30 | Sport, DIY,Traveling | HTML Markup, JavaScript | 4-8h/day | romkoblyskavka markhevkaroman@gmail.com https://www.facebook.com/markhevka|
 |6| Jared Hlukhovetsky | 25 | Mountains, Car driving, WoW | HTML Markup, JavaScript, Marketing | 3-4h/day | Yaroslav Hlukhovetsky jaredhlukhovtsky@gmail.com |
 |7| Vasyl Khoroshcho | 24 | Repairing, Unity3d | {what you can do} | 2-3h/d | Vasyl Khoroshcho khoroshchov@gmail.com https://www.facebook.com/khoroshchov |
-|8| Dmytro Tsmots | 26 | Repairing, Mountains, Ping-Pong | Frontend, Database | 3-6h/day | Dmytro Tsmots, dmytro.tsmots@gmail.com, https://www.facebook.com/dmytro.tsmots |
+|8| Dmytro Tsmots | 26 | Repairing, Mountains, Ping-Pong | Frontend, UX | 3-6h/day | Dmytro Tsmots, dmytro.tsmots@gmail.com, https://www.facebook.com/dmytro.tsmots |
 |9| Ihor Pylypyak | 26 | Football, Animals, Traveling | Frontend, HTML Markup | 3h/day | {ihor666777, ihorpylypyak@gmail.com & https://www.facebook.com/ihor.pylypyak} |
 |10| Volodymyr Medvid | 20 | Chess, Psychology | BackEnd, Frontend, UX | 5-8h/day | volodymyrmedvid medvid.volodya@gmail.com https://www.facebook.com/volodimir.medvid |
 |11| Gnylytsya Vitalik | 25 | Business, Sport, Music | Front-End | 1-3 | gnylytsya, gnylytsya@gmail.com & https://www.facebook.com/gnylytsya |
