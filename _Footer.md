@@ -1,1 +1,1 @@
-{11}	{Gnylytsya Vitalik}	{25}	{Business, Sport, Music}	{Front-End}	{1-3+}	{gnylytsya, gnylytsya@gmail.com & https://www.facebook.com/gnylytsya}
+{11}    {Gnylytsya Vitalik}    {25}    {Business, Sport, Music}    {Front-End}    {1-3+}    {gnylytsya, gnylytsya@gmail.com & https://www.facebook.com/gnylytsya}
