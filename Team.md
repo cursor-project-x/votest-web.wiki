@@ -13,5 +13,5 @@
 |9| Ihor Pylypyak | 26 | Football, Animals, Traveling | Frontend, HTML Markup | 3h/day | {ihor666777, ihorpylypyak@gmail.com & https://www.facebook.com/ihor.pylypyak} |
 |10| Volodymyr Medvid | 20 | Chess, Psychology | BackEnd, Frontend, UX | 5-8h/day | volodymyrmedvid medvid.volodya@gmail.com https://www.facebook.com/volodimir.medvid |
 |11| Gnylytsya Vitalik | 25 | Business, Sport, Music | Front-End | 1-3 | gnylytsya, gnylytsya@gmail.com & https://www.facebook.com/gnylytsya |
-|12| Yaryna Yavor | 21	| Music, Playing on the piano, Swimming, Traveling, Beaded embroidery, Сooking  | FrontEnd | 4h/day | yarynayavor yourhurt09@gmail.com Skype:yavor19952010 https://www.facebook.com/yara.lviv.ua |
+|12| Yaryna Yavor | 21	| Music, Playing on the piano, Swimming, Traveling, Beaded embroidery, Сooking  | FrontEnd | 4h/day | yarynayavor, skype:yavor19952010 yourhurt09@gmail.com https://www.facebook.com/yara.lviv.ua |
 |{n}| {name} | {age} | {interests} | {what you can do} | {hours available per day} | {skype, email & facebook} |
